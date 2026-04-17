@@ -6,8 +6,12 @@ Este é um kit de inicialização para novos projetos web PHP, focado em simplic
 
 ### Opção 1: Clonando via Git
 Se você deseja clonar este repositório para iniciar seu projeto:
+Crie uma pasta para o novo projeto
+Entre na pasta do novo projeto
+Usando o terminal, de dentro da pasta do novo projeto, clone o repositorio do github
+
 ```bash
-mkdir pasta-do-novo-projeto
+mkdir pasta-do-novo-projeto  
 cd pasta-do-novo-projeto
 git clone https://github.com/seu-usuario/micro-framework-kit.git .
 ```
